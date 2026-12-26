@@ -1,0 +1,6 @@
+fractions: 7805 targets, denominators 2..160, max depth 159
+crossing: 42396 profiles, k=6..10, r=2..7, forced preservation/shift = 135/135
+five-uniform: r=2..15, profiles=3896, pivot tests=56, label lists=7616, proper supports=43611
+intersection: 402394 lists of r+1 distinct sets, 1064 disjoint r-lists
+separated sets: 125466 multiplicity vectors, r=2..10
+All finite checks passed.

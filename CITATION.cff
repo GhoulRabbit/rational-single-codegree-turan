@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the preferred citation."
+type: software
+title: "Rational codegree Turán densities of single hypergraphs"
+authors:
+  - family-names: Nie
+    given-names: Zirun
+    affiliation: "Qiuzhen College, Tsinghua University"
+version: "1.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/GhoulRabbit/rational-single-codegree-turan"
+url: "https://ghoulrabbit.github.io/rational-single-codegree-turan/"
+preferred-citation:
+  type: report
+  title: "Rational codegree Turán densities of single hypergraphs"
+  authors:
+    - family-names: Nie
+      given-names: Zirun
+  year: 2026
+  month: 12
+  version: "1.0"
+  url: "https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v1.0"
