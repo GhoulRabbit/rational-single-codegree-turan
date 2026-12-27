@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rational codegree Turán densities of single hypergraphs · Zirun Nie</title>
-<meta name="description" content="We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun for all uniformities k ≥ 5. Every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.">
+<meta name="description" content="We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in full. For every k ≥ 3, every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.">
 <meta name="citation_title" content="Rational codegree Turán densities of single hypergraphs">
 <meta name="citation_author" content="Nie, Zirun">
 <meta name="citation_publication_date" content="2026/12/27">
@@ -37,18 +37,18 @@ pre{background:#eff3f1;padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere;
 h1,h2,p,li{overflow-wrap:anywhere}ul{padding-left:1.2em}li{margin:.12em 0}.cite{padding:1.2em;background:#f1f5f3}a{overflow-wrap:anywhere}</style>
 </head>
 <body><main>
-<header><p class="series"><a href="https://ghoulrabbit.github.io/">Research preprints</a> · Version 1.0</p>
+<header><p class="series"><a href="https://ghoulrabbit.github.io/">Research preprints</a> · Version 2.0</p>
 <h1>Rational codegree Turán densities of single hypergraphs</h1>
 <p>Zirun Nie · Qiuzhen College, Tsinghua University · 27 December 2026</p></header>
-<nav><a href="paper.pdf">Read the PDF</a><a href="paper.tex">Source</a><a href="https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v1.0">Version 1.0</a><a href="https://github.com/GhoulRabbit/rational-single-codegree-turan">Repository</a></nav>
-<p>We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun for all uniformities k ≥ 5. Every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.</p>
+<nav><a href="paper.pdf">Read the PDF</a><a href="paper.tex">Source</a><a href="https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v2.0">Version 2.0</a><a href="https://github.com/GhoulRabbit/rational-single-codegree-turan">Repository</a><a href="https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v1.0">First edition</a></nav>
+<p>We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in full. For every k ≥ 3, every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.</p>
 <h2>Original problem</h2>
 <p><a href="https://arxiv.org/pdf/2601.00758#page=2">Gao, Pikhurko, Rong and Sun, Conjecture 1.2</a></p>
-<p>Is every rational in [0,1) a codegree Turán density of one finite forbidden k-uniform hypergraph?</p><p>For k ≥ 5, if x &lt; 1/r is a single codegree Turán density and r is a positive integer, then so is 1/(r+1−rx). This exact transfer, valid even for irrational x, realizes every rational in [0,1) by descent on the numerator. Three rounds of neighborhood witnesses give one fixed product regardless of the excess over the threshold. The exact problem for k = 3 and k = 4 remains open.</p>
-<section lang="zh"><h2>单个禁图的有理共度图兰密度</h2><p>对每个 k≥5 和每个小于 1 的非负有理数，都存在一个有限 k 元超图，只禁掉它就能精确得到指定的共度图兰密度。证明对单禁图密度 x&lt;1/r 实现了变换 1/(r+1−rx)，用三轮邻域见证固定同一个禁图。三元和四元的精确实现仍待解决。</p></section>
-<h2>Citation</h2>
-<p class="cite">Zirun Nie. Rational codegree Turán densities of single hypergraphs. Preprint, version 1.0, 27 December 2026. https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v1.0</p>
+<p>Is every rational in [0,1) the codegree Turán density of a single forbidden k-uniform hypergraph for every k ≥ 3, including 3-graphs and 4-graphs?</p><p>Theorem 1.1 realizes every rational in [0,1) in every uniformity k ≥ 3. This also answers the denseness question of Mubayi and Zhao. A single finite product is chosen before the excess in minimum codegree is specified. In the case of triples we prove a realization property for products with aligned phases modulo three. For four vertices per edge we use cyclic marks. For k ≥ 5 we prove the transfer x ↦ 1/(r+1−rx) on single codegree densities x &lt; 1/r, including irrational inputs.</p>
+<section lang="zh"><h2>单个禁图的有理共度图兰密度</h2><p>给定任意整数 k≥3 和任意非负有理数 y&lt;1，都有一个有限 k 元超图 F，只禁掉 F 时极限最小共度比例恰为 y。由此也解决了 Mubayi 和 Zhao 的单禁图共度图兰密度稠密性问题。第 2 版首次给出三元证明，并在同一个有限测试引理下纳入四元与更高阶的证明。</p></section>
+<p>Version 2 adds the proof for triples and includes the complete exact arguments for all higher uniformities. See the <a href="https://github.com/GhoulRabbit/single-codegree-densities-four/tree/v2.0">earlier four-uniform paper</a> and the <a href="https://math.gsu.edu/yzhao6/codegree.pdf#page=14">denseness question</a>.</p><h2>Citation</h2>
+<p class="cite">Zirun Nie. Rational codegree Turán densities of single hypergraphs. Preprint, version 2.0, 27 December 2026. https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v2.0</p>
 <p><a href="CITATION.cff">Citation file</a> · <a href="SHA256SUMS">File checksums</a></p>
-<h2>Finite checks</h2><ul><li><a href="check.py">check.py</a></li><li><a href="checks.txt">checks.txt</a></li></ul>
-<footer><a href="https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/v1.0/README.md">Notes and verification</a> · <a href="https://ghoulrabbit.github.io/zh/">论文总目</a></footer>
+<h2>Verification</h2><ul><li><a href="check.py">check.py</a></li><li><a href="checks.txt">checks.txt</a></li><li><a href="crosscheck.py">crosscheck.py</a></li><li><a href="four.py">four.py</a></li><li><a href="higher.py">higher.py</a></li><li><a href="VERIFICATION.md">VERIFICATION.md</a></li><li><a href="verify.py">verify.py</a></li></ul>
+<footer><a href="https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/v2.0/README.md">Notes and verification</a> · <a href="https://ghoulrabbit.github.io/zh/">论文总目</a></footer>
 </main></body></html>

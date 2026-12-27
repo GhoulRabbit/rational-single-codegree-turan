@@ -1,6 +1,87 @@
+
+=== higher.py ===
 fractions: 7805 targets, denominators 2..160, max depth 159
 crossing: 42396 profiles, k=6..10, r=2..7, forced preservation/shift = 135/135
 five-uniform: r=2..15, profiles=3896, pivot tests=56, label lists=7616, proper supports=43611
 intersection: 402394 lists of r+1 distinct sets, 1064 disjoint r-lists
 separated sets: 125466 multiplicity vectors, r=2..10
 All finite checks passed.
+
+=== four.py ===
+Uniformity four, exact realization
+distinct labels on A triples: 210 of 343
+reduced targets (denominators through 200), maximum T1 steps: (12231, 199)
+coarse alignment and marked roots, r = 3..12, P/Q = 1/4: 3750
+additional marked roots, r in {3,4,5,7,11}, Q = 1..8, all P: 74550
+two-color B roots, Q = 3..9: 18088
+permitted single-color edge transitions, Q = 3..9: 16232
+nonempty supports with interval lengths, cycle orders 1..12: 90036
+variable mark minimum tests, Q = 3..9: 3304
+All finite checks of the exact argument passed.
+
+=== verify.py ===
+Coarse relations: ['00 11 22', '01 12 20', '02 10 21']
+
+q = 3
+Surviving windows of widths 2 through 5: [18, 6, 6, 6]
+Window representatives:
+  00000 11111 22222
+  01201 12012 20120
+  02102 10210
+  02102 10210 21021
+Last arrows: ['00 11 22', '01 12 20', '02 10', '02 10 21']
+Full triples: ['000 111 222', '012 120 201', '021 102 210']
+
+q = 4
+Maximal phase sets: 20
+  000 001 010 100 111 222 333 | 1
+  000 023 033 111 230 302 303 330 | 0
+  000 032 033 111 203 303 320 330 | 0
+  001 010 012 013 100 120 130 201 301 | 1
+  001 010 021 031 100 102 103 210 310 | 1
+Surviving windows of widths 2 through 5: [333, 39, 11, 11]
+Window representatives:
+  00000 11111 22222 33333
+  01312 13020 20231
+  03210 10321 21032
+  03210 21032
+Last arrows: ['00 11 22 33', '01 13 20', '03 10 21', '03 21']
+Full triples: ['000 111 222 333']
+
+q = 5
+Maximal phase sets: 16
+  000 001 010 100 222 444 | 1
+  000 111 222 333 444 | -
+  013 023 130 230 301 302 | 0
+  031 032 103 203 310 320 | 0
+Surviving windows of widths 2 through 5: [36, 16, 21, 6]
+Window representatives:
+  00000 11111 22222 33333 44444
+  02413 13024 24130 30241
+Last arrows: ['00 11 22 33 44', '02 13 24 30']
+Full triples: ['000 111 222 333 444']
+
+All checks passed.
+
+=== crosscheck.py ===
+q = 3
+backwards ['00 11 22']
+full ['000 111 222', '012 120 201', '021 102 210']
+counts [18, 6, 6, 6]
+windows ['00000 11111 22222', '01201 12012 20120', '02102 10210', '02102 10210 21021']
+q = 4
+backwards ['00 11 22 33']
+full ['000 111 222 333']
+all phase sets and maximal sets 141 20
+counts [333, 39, 11, 11]
+windows ['00000 11111 22222 33333', '01312 13020 20231', '03210 10321 21032', '03210 21032']
+q = 5
+backwards ['00 11 22 33 44']
+full ['000 111 222 333 444']
+all phase sets and maximal sets 61 16
+counts [36, 16, 21, 6]
+windows ['00000 11111 22222 33333 44444', '02413 13024 24130 30241']
+distinct positive rational inputs checked 76115
+marked updates 107184
+cyclic subsets checked 252754
+Cross-checks passed.
