@@ -1,6 +1,6 @@
 # Rational codegree Turán densities of single hypergraphs
 
-Version 2.0, 27 December 2026
+Version 2.1, 27 December 2026
 
 ## Scope
 
@@ -35,4 +35,4 @@ For triples the two implementations give the following numbers of surviving supp
 
 For four and five colors the respective phase classifications have 141 and 61 nonempty admissible sets, of which 20 and 16 are maximal. Both programs also check the two- and three-column assertions of the finite classification.
 
-The finite classifications enter the proof for triples. The additional sample calculations illustrate the unrestricted arguments in the manuscript. The product, compactness and limiting arguments are proved on paper. This version contains no Lean formalization.
+The finite classifications enter the proof for triples. The additional sample calculations illustrate the unrestricted arguments in the manuscript. The product, compactness and limiting arguments are proved on paper. The [Lean source and reproduction instructions](lean/README.md) cover Lemma 12.2, ordinary box iteration and palette exclusion, the one-coordinate congruence and three-phase quotient in Lemma 16.1, the cyclic multiplicity count in Section 7, and the all-uniformity rational induction with the combinatorial theorems as hypotheses. The formalization is partial. The Python enumerations above remain separate.

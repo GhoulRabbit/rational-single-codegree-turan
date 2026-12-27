@@ -41,7 +41,7 @@
 {\fontsize{19bp}{23bp}\selectfont\bfseries Rational codegree Turán densities\\of single hypergraphs\par}
 \vspace{6pt}{\large Zirun Nie\par}
 {\small Qiuzhen College, Tsinghua University\par}
-\vspace{3pt}Version 2.0, 27 December 2026
+\vspace{3pt}Version 2.1, 27 December 2026
 \end{center}
 
 \noindent\textbf{Abstract.}
@@ -3484,6 +3484,34 @@ In particular it finds 141 and 61 nonempty sets of phase maps
 before restricting to the 20 and 16 maximal ones, respectively.
 It gives the same two tables as the first calculation.
 
+\section*{Lean verification}
+
+The accompanying Lean~4.19.0 development proves both parts of
+Lemma~\ref{t-lem:lag} with the stated common time and depth.
+For the ordinary case the explicit order condition is
+\(n\xi>q\). The proof keeps an arithmetic progression for each
+difference between the selected return times. It also verifies
+the iteration of boxes and the cyclic palette exclusion in
+Proposition~\ref{t-prop:prime} for products of ordinary tests,
+given \(q+1\) initial vertices in each factor and \(q\nmid L\).
+
+For Lemma~\ref{t-lem:congruence} the development proves
+\eqref{t-eq:congruence} under the stated avoidance, closure and
+sum conditions. It proves that a nonempty symmetric completion
+system on at most four classes, with the involution law and no
+diagonal fixed point, is exactly the three-phase system up to
+relabeling. It also verifies the final multiplicity count in
+Section~\ref{h-end} from the maximality inequality.
+
+The formal proof of the rational induction in
+Theorem~\ref{whole} covers every \(k\ge3\), including the strict
+endpoints and the stronger alignment condition below \(1/3\).
+It takes the combinatorial transfers, base constructions and
+extraction statements as hypotheses. The hypergraph constructions,
+sampling and limiting arguments, the full aligned product
+reduction and the enumeration of word supports remain outside
+this formalization.
+
 \section*{Acknowledgment}
 I asked for a substantial open problem and for methods that could
 be carried from one problem to another. The distinction between
@@ -3494,6 +3522,8 @@ paper proving the conjecture in its full range. Astra, an AI
 assistant from OpenAI, identified the problems and relevant
 literature, developed the constructions and proofs, carried out
 the finite calculations and proof checks, and drafted the manuscript.
+Astra also formalized the results listed above and checked
+the Lean proofs for this revision.
 
 \begin{thebibliography}{99}
 \raggedright
