@@ -1,0 +1,329 @@
+{
+  "axiomChanges": {
+    "Codegree150.QuotientRules.inject": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.QuotientRules.no_two": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.Sections.congruence": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.Sections.replace_one": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.fin_three": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.inverse_interval": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.large.mono": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.period_least": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Codegree150.period_multiple": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "axioms": {
+    "Codegree150.Levels.advance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.Levels.fork": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.Levels.path": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.Levels.rounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.QuotientRules.four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.QuotientRules.inject": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.QuotientRules.linked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.QuotientRules.no_third": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.QuotientRules.no_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.QuotientRules.phase_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.Sections.congruence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.Sections.replace_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.Sections.same_symm": [],
+    "Codegree150.TripleRules.predecessor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.all_fracs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.all_uniformities": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.bounded_return": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.box_iteration": [
+      "Classical.choice"
+    ],
+    "Codegree150.cyclic_multiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.cyclic_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.excess_overlap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.fin_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.four_induction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.higher_induction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.inverse_data": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.inverse_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.large.mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.large.pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.mem_neighbors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.ordinary_palette_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.ordinary_return": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.ordinary_return_lcm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.period_least": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.period_multiple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.reciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.test_product_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.test_return_lcm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.triple_induction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Codegree150.upper_induction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compilerOptions": [
+    "-j",
+    "1"
+  ],
+  "formalizationTag": "lean-v4.37.1",
+  "format": 1,
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "method": "Direct compilation and named axiom queries. The original version-specific wrapper was not run.",
+  "modules": [
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "Single150.lean",
+      "sha256": "58028e9115261cfac6f61da067ad4d2bf0a6823ba082b03ebb5cee31469efe8c",
+      "warnings": 0
+    }
+  ],
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "paperVersion": "2.1",
+  "previousCommit": "0fd049012b7b2f8a2776d9beb24afab72129a81c",
+  "priorAxiomCount": 39,
+  "scope": "Compilation of the listed Lean sources. See README.md for the scope of the proofs.",
+  "sourceFiles": 1,
+  "warningCount": 0
+}

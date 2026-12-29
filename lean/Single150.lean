@@ -1,6 +1,6 @@
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Data.Rat.Lemmas
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Data.Finset.Card
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
@@ -307,11 +307,10 @@ theorem ordinary_return_lcm [Fintype V] (hq : 3 ≤ q) (ξ : ℝ)
   have eq : (q:ℝ) * ((1/q + ξ) * Fintype.card V)
       = Fintype.card V + (q:ℝ) * (ξ * Fintype.card V) := by
     field_simp
-    ring
   have a := mul_le_mul_of_nonneg_left (degree x y h) pos.le
   rw [eq] at a
   have b := mul_lt_mul_of_pos_left order pos
-  have c := lt_of_lt_of_le (add_lt_add_left b (Fintype.card V : ℝ)) a
+  have c := lt_of_lt_of_le (add_lt_add_of_le_of_lt (le_refl (Fintype.card V : ℝ)) b) a
   exact_mod_cast c
 
 end Codegree150
@@ -679,7 +678,6 @@ theorem inverse_data {p s r : ℕ} (hp : 0 < p) (hr : 1 ≤ r)
     unfold frac
     push_cast
     field_simp
-    ring
   have answer : 1 / ((r:ℚ)+1 - frac a p) = frac p s := by
     rw [eq]
     unfold frac
@@ -715,7 +713,7 @@ theorem upper_induction {G : ℚ → Prop} (zero : G 0) (close : Closing G)
   apply all_fracs
   intro p
   induction p using Nat.strong_induction_on with
-  | h p ih =>
+  | ind p ih =>
     intro s hs
     by_cases hp : p = 0
     · simpa [frac,hp] using zero
@@ -732,7 +730,7 @@ theorem higher_induction {G : ℚ → Prop} (zero : G 0)
   apply all_fracs
   intro p
   induction p using Nat.strong_induction_on with
-  | h p ih =>
+  | ind p ih =>
     intro s hs
     by_cases hp : p = 0
     · simpa [frac,hp] using zero
@@ -803,7 +801,7 @@ lemma TripleRules.predecessor (H : TripleRules G B A)
   have go : (1+frac a s)/q = frac p s := by
     unfold frac
     field_simp
-    linarith only [congrArg (fun u : ℚ => u * s) eq']
+    linarith only [eq']
   have xA : 4 ≤ q → A (frac a s) := by
     intro h4
     apply ha
@@ -830,7 +828,7 @@ lemma reciprocal {p q s : ℕ} (hp : 0 < p) (e : s = q*p) :
 theorem triple_induction (H : TripleRules G B A) (s p : ℕ)
     (hp : 0 < p) (hs : 2*p < s) : Ready B A (frac p s) := by
   induction p using Nat.strong_induction_on with
-  | h p ih =>
+  | ind p ih =>
     by_cases h : 5*p < s
     · have b : frac p s < 1/5 := by
         have sp : (0:ℚ) < s := by exact_mod_cast (show 0 < s by omega)

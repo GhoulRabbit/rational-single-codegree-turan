@@ -12,19 +12,34 @@ This is a partial formalization of version 2.1. The mathematical reference is th
 
 The construction of the spectra, probabilistic sampling, asymptotic estimates, structural derivation of the quotient and its cardinality, aligned-product reduction, proof of the combinatorial transfer rules and enumeration of profiles remain in the mathematical manuscript and its separate computational supplements. In particular the arithmetic theorem is conditional on those rules.
 
-## Offline reproduction
+## Lean 4.37.1
 
-Use Python 3.10 or later with its standard library, Lean 4.19.0, and a prebuilt mathlib v4.19.0 checkout with dependencies in its standard Lake directory layout. Set the environment variables LEAN150_LEAN to the toolchain executable and LEAN150_MATHLIB to the mathlib root. From a fresh copy of this directory run
+The [toolchain](lean-toolchain) and [Lake configuration](lakefile.toml) pin Lean 4.37.1 and [mathlib](https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf). The [build record](verification-4.37.1.json) gives the SHA-256 of [the source](Single150.lean), the dependency revisions and all 39 axiom reports. Direct compilation with the default warning policy produced no warnings. The original Python wrapper was not rerun.
 
+The following 9 declarations now depend on `Classical.choice`.
+
+* `Codegree150.QuotientRules.inject`
+* `Codegree150.QuotientRules.no_two`
+* `Codegree150.Sections.congruence`
+* `Codegree150.Sections.replace_one`
+* `Codegree150.fin_three`
+* `Codegree150.inverse_interval`
+* `Codegree150.large.mono`
+* `Codegree150.period_least`
+* `Codegree150.period_multiple`
+
+30 previously checked axiom sets are unchanged.
+
+In particular, the dependencies of `Codegree150.all_uniformities` are unchanged. Across all 39 declarations the only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
+
+## Reproduction
+
+With Elan and Git installed, run the following in this directory.
+
+```sh
+lake update
+lake exe cache get
+lake env lean -j 1 Single150.lean
 ```
-python -I verify.py
-```
 
-The script constructs LEAN_PATH locally and runs
-
-```
-lean -j 1 -DwarningAsError=true -o Single150.olean Single150.lean
-```
-
-The script checks the toolchain, rejects proof placeholders and unsafe shortcuts, compiles the source and examines all 39 explicit axiom reports. The permitted Lean foundations are propext, Classical.choice and Quot.sound. No additional axioms were used. The compiler transcript is [Single150.log](Single150.log). [VERIFIED.json](VERIFIED.json) records the argument vector, check time and hashes of the source, object and log. Its source_paper_sha256 refers to the cited version 2.0. The current release hashes are in the parent manifest. The object is built locally and its digest may depend on the build environment.
-
+The final command checks the file and prints the dependencies of the 39 named declarations. Compare them with the `axioms` entries in the record, ignoring the order within each set. The previous verification scripts, checksums and transcripts belong to the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/0fd049012b7b2f8a2776d9beb24afab72129a81c/lean). The arithmetic induction uses the stated transfer rules and the zero, half, higher-uniformity, four-uniform and triple inputs. The paper proves the combinatorial reductions.
