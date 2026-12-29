@@ -6,7 +6,7 @@ Zirun Nie · Qiuzhen College, Tsinghua University · Version 2.1, 27 December 20
 
 We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in full. For every k ≥ 3, every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.
 
-The new case in version 2 is k = 3. The paper gives a common proof framework and includes the full arguments from [version 1 for k ≥ 5](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v1.0) and the [four-uniform preprint](https://github.com/GhoulRabbit/single-codegree-densities-four/tree/v2.0).
+A common proof covers triples and every higher uniformity.
 
 **Lean 4.37.1.** [`lean-v4.37.1`](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/lean-v4.37.1) fixes the proof files and toolchain for this check. See [build instructions](lean/README.md) and the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/0fd049012b7b2f8a2776d9beb24afab72129a81c). The manuscript remains at version 2.1. Its statements and the scope of the formalization are unchanged.
 
@@ -22,7 +22,7 @@ Run the [finite checks](check.py) and compare with the [recorded output](checks.
 
 ## Problem and version links
 
-[Gao, Pikhurko, Rong and Sun, Conjecture 1.2](https://arxiv.org/pdf/2601.00758#page=2) · [Mubayi and Zhao, Section 5](https://math.gsu.edu/yzhao6/codegree.pdf#page=14) · [Paper page](https://ghoulrabbit.github.io/rational-single-codegree-turan/) · [Version 2.1](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v2.1) · [First edition](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v1.0) · [Version 2.0](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v2.0) · [Citation](CITATION.cff) · [Original checksums](https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/0fd049012b7b2f8a2776d9beb24afab72129a81c/SHA256SUMS)
+[Gao, Pikhurko, Rong and Sun, Conjecture 1.2](https://arxiv.org/pdf/2601.00758#page=2) · [Mubayi and Zhao, Section 5](https://math.gsu.edu/yzhao6/codegree.pdf#page=14) · [Paper page](https://ghoulrabbit.github.io/rational-single-codegree-turan/) · [Version 2.1](https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/v2.1) · [Citation](CITATION.cff) · [Original checksums](https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/0fd049012b7b2f8a2776d9beb24afab72129a81c/SHA256SUMS)
 
 Is every rational in [0,1) the codegree Turán density of a single forbidden k-uniform hypergraph for every k ≥ 3, including 3-graphs and 4-graphs? Theorem 1.1 realizes every rational in [0,1) in every uniformity k ≥ 3. This also answers the denseness question of Mubayi and Zhao. A single finite product is chosen before the excess in minimum codegree is specified. In the case of triples we prove a realization property for products with aligned phases modulo three. For four vertices per edge we use cyclic marks. For k ≥ 5 we prove the transfer x ↦ 1/(r+1−rx) on single codegree densities x < 1/r, including irrational inputs.
 
